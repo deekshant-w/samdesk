@@ -1,0 +1,18 @@
+[project]
+name = "samdesk"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+day1 = "p1:main"
+day2 = "p2:main"
+
+[tool.hatch.build.targets.wheel]
+include = ["p1.py", "p2.py"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
